@@ -231,6 +231,7 @@ class _BlockScreenWidgetState extends State<BlockScreenWidget> with TickerProvid
                   gradientType: GradientType.linear,
                 ).animateOnPageLoad(animationsMap['textOnPageLoadAnimation3']!),
               ),
+              /// first commit
               Padding(
                 padding: const EdgeInsetsDirectional.fromSTEB(0.0, 180.0, 0.0, 0.0),
                 child: Text(
